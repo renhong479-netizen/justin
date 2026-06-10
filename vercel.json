@@ -1,0 +1,20 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "installCommand": "npm install",
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "functions": {
+    "api/deepseek/copy.js": {
+      "maxDuration": 10
+    },
+    "api/seedream/image.js": {
+      "maxDuration": 10
+    }
+  }
+}
